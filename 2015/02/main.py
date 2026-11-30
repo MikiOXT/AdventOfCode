@@ -1,4 +1,4 @@
-def main():
+def main() -> None:
     with open("./2015/02/gifts.txt") as f:
         raw_gifts = f.readlines()
         total = 0
